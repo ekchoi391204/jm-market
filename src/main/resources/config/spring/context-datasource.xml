@@ -6,7 +6,7 @@
     
     <bean id="dataSourceSpied" class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close">
 		<property name="driverClassName" value="oracle.jdbc.driver.OracleDriver"/>
-		<property name="url" value="jdbc:oracle:thin:@db.cloud-6.local:1521:chmdb" />
+		<property name="url" value="jdbc:oracle:thin:@db.cloud.local:1521:chmdb" />
 		<property name="username" value="chmainadmin" />
 		<property name="password" value="cloudhat210!" />
     </bean>
